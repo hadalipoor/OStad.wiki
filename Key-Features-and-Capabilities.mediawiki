@@ -8,7 +8,7 @@
 : Manages configuration settings across the system, allowing for easy adjustments and consistent application of settings, thereby enhancing system stability and usability.
 
 ;'''Database Management'''
-: Features a robust DatabaseSeeder class for seeding initial data and permissions, along with advanced database controllers, ensuring seamless data management and integrity.
+: Features a robust DatabaseSeeder class for seeding initial data and permissions, along with advanced database controllers, ensuring seamless data management and integrity. Also you can implement you own entity and controller and use this boilerplate's database controller features.
 
 ;'''Error Handler'''
 : Implements an efficient error handling mechanism that ensures reliable system operations, enabling quick identification and resolution of issues.
@@ -41,20 +41,17 @@
 : Offers a custom class for handling date and time functionalities, including support for Jalali (Persian) DateTime, catering to specific regional requirements.
 
 === Specialized Features: ===
-;'''Battery Management'''
-: Provides advanced battery management capabilities, optimizing power usage and ensuring system longevity.
-
-;'''Bluetooth Management'''
-: Comprehensive handling of Bluetooth functionalities, enabling effective wireless communication and device integration.
-
-;'''Camera Management'''
-: Efficient management of camera operations, supporting various functionalities essential for image capturing and processing.
-
 ;'''Clock Management'''
 : Offers versatile clock functionalities with support for multiple clock types, ensuring accurate timekeeping and synchronization.
 
-;'''Account Management'''
-: Features a dedicated class for managing user accounts, streamlining user authentication and access control.
+;'''Battery Management''' (Future capabilities)
+: Provides advanced battery management capabilities, optimizing power usage and ensuring system longevity.
+
+;'''Bluetooth Management''' (Future capabilities)
+: Comprehensive handling of Bluetooth functionalities, enabling effective wireless communication and device integration.
+
+;'''Camera Management''' (Future capabilities)
+: Efficient management of camera operations, supporting various functionalities essential for image capturing and processing.
 
 === Code Generation from JSON File: ===
 ;'''Database Tables and CRUD'''
