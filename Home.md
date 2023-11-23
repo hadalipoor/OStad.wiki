@@ -5,7 +5,7 @@ OStad Boilerplate Wiki
 - **Contents**: A list of main pages, each linking to a dedicated page.
 
 ### [1. Introduction](#Introduction)
-- [Overview of Ostad Boilerplate](/Overview-of-Ostad-Boilerplate)
+- [Overview of Ostad Boilerplate](/hadalipoor/OStad/wiki/Overview-of-Ostad-Boilerplate)
 - [Key Features and Capabilities](#Key-Features-and-Capabilities)
 - [Licensing Information](#Licensing-Information)
 
