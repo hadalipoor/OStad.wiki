@@ -1,8 +1,4 @@
-OStad Boilerplate Wiki
-
-### Home Page
-- **Welcome to the OStad Boilerplate Wiki**: A brief introductory message.
-- **Contents**: A list of main pages, each linking to a dedicated page.
+#### OStad Boilerplate Wiki
 
 ### [1. Introduction](#Introduction)
 - [Overview of Ostad Boilerplate](/hadalipoor/OStad/wiki/Overview-of-Ostad-Boilerplate)
