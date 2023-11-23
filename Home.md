@@ -1,4 +1,4 @@
-#### OStad Boilerplate Wiki
+# OStad Boilerplate Wiki
 
 ### [1. Introduction](#Introduction)
 - [Overview of Ostad Boilerplate](/hadalipoor/OStad/wiki/Overview-of-Ostad-Boilerplate)
