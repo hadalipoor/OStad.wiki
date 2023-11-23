@@ -2,7 +2,7 @@
 
 ### [1. Introduction](#Introduction)
 - [Overview of Ostad Boilerplate](/hadalipoor/OStad/wiki/Overview-of-Ostad-Boilerplate)
-- [Key Features and Capabilities](#Key-Features-and-Capabilities)
+- [Key Features and Capabilities](/hadalipoor/OStad/wiki/Key-Features-and-Capabilities)
 - [Licensing Information](#Licensing-Information)
 
 ### [2. Getting Started](#Getting-Started)
