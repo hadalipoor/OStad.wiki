@@ -1,4 +1,4 @@
-Understood. Let's reformat the structure into a Wikimedia style, suitable for a GitHub wiki, where each main topic links to a dedicated page. This approach will make the documentation more organized and easier to navigate.
+OStad Boilerplate Wiki
 
 ### Home Page
 - **Welcome to the OStad Boilerplate Wiki**: A brief introductory message.
@@ -44,5 +44,3 @@ Understood. Let's reformat the structure into a Wikimedia style, suitable for a 
 ### [8. Change Log and Updates](#Change-Log-and-Updates)
 - [History of Changes](#History-of-Changes)
 - [Latest Updates and Features](#Latest-Updates-and-Features)
-
-Each of the above main topics (denoted by [Title](#Link)) would be a separate page in your GitHub wiki. The `#Link` in each case should be replaced with the actual URL of the page within your GitHub wiki. This structure ensures that your wiki is neatly organized, with each significant topic having its dedicated page for detailed explanations, examples, and guidelines.
