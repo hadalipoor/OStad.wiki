@@ -1,0 +1,84 @@
+= System Requirements =
+OStad Boilerplate is compatible with operating systems that support the Arduino IDE/CLI, such as Windows, macOS, and Linux. The boilerplate and code compile using the Arduino CLI, recommended for an effective development experience. Visual Studio Code is suggested for full access to all classes and features of OStad.
+
+;Key Points:
+* Compatible with operating systems supporting Arduino IDE/CLI.
+* Recommended to use Arduino CLI for compiling.
+* Visual Studio Code is suggested for accessing all OStad features.
+
+;Tested Devices:
+* The primary and currently only tested device for OStad is the ESP32.
+* Plans are underway to extend support to other boards in the future.
+
+= Software Dependencies =
+The OStad library requires several Arduino libraries. Below is a list of these dependencies with GitHub links:
+
+;PCF8574:
+* Supports the PCF8574 I2C IO expander.
+* GitHub: [https://github.com/RobTillaart/PCF8574 RobTillaart/PCF8574].
+
+;HTTPS_Server_Generic:
+* For setting up HTTPS/HTTP Servers on ESP32 and other boards.
+* GitHub: [https://github.com/khoih-prog/HTTPS_Server_Generic khoih-prog/HTTPS_Server_Generic].
+
+;Functional-Vlpp:
+* Aids in functional programming for Arduino SAMD boards.
+* GitHub link unavailable.
+
+;ArduinoJson:
+* A JSON library for Arduino and embedded C++.
+* GitHub: [https://github.com/bblanchon/ArduinoJson bblanchon/ArduinoJson].
+
+;RTClib:
+* For real-time clock modules.
+* GitHub: [https://github.com/adafruit/RTClib adafruit/RTClib].
+
+;Adafruit_BusIO:
+* Provides abstractions for I2C and SPI.
+* GitHub: [https://github.com/preciserf/adafruit_busio preciserf/adafruit_busio].
+
+;LiquidCrystal_I2C:
+* For interfacing with LiquidCrystal LCD displays via I2C.
+* GitHub: [https://github.com/fdebrabander/Arduino-LiquidCrystal-I2C-library fdebrabander/Arduino-LiquidCrystal-I2C-library].
+
+;Adafruit-GFX-Library-master:
+* Core graphics library by Adafruit.
+* GitHub: [https://github.com/adafruit/Adafruit-GFX-Library adafruit/Adafruit-GFX-Library].
+
+;Adafruit_SSD1306-master:
+* Supports SSD1306 OLED displays.
+* GitHub: [https://github.com/adafruit/Adafruit_SSD1306 adafruit/Adafruit_SSD1306].
+
+Python-based code generator (Ostat.py) in the boilerplate requires Python installation and associated libraries.
+
+= Installation Guide =
+
+== Downloading and Installing OStad ==
+The OStad library offers functionalities like web server capabilities, dynamic pin management, and secure data communication. Follow these steps:
+
+# '''Download the Library''': Visit the [https://github.com/hadalipoor/OStad OStad GitHub repository] to download the library.
+
+== Additional Setup for Code Generator ==
+OStad includes a Python-based code generator (OStad.py). Follow these steps:
+
+# '''Install Python''': Ensure Python is installed. If not, download it from [https://www.python.org/ the official Python website].
+# '''Set Up the Code Generator''':
+## Navigate to the library folder and enter the code generator directory:
+   <code>cd .\code_generator</code>
+## To start the code generator with a GUI, run:
+   <code>python OStad.py</code>
+## Alternatively, for command line usage:
+   <code>python OStad.py generate JSON_FILE.json</code>
+
+== Preparing the Development Environment ==
+After generating the project:
+
+# '''Open the Project in VS Code''': Open the generated project folder in Visual Studio Code.
+# '''Configure Arduino Board Settings''': In Arduino IDE or VS Code with the Arduino extension, select 'ESP32' as the board. Choose at least 2MB of app space like 'Huge APP'.
+# '''Upload to the ESP32 Board''': Upload your code to the ESP32 Arduino board.
+
+= Configuration Requirements =
+Due to the size of the code (over 1.5 MB), the default ESP32 partitioning scheme is insufficient for OStad. Use 'hugeapp' or any other configuration that offers at least 2 MB for code storage.
+
+= Initial Setup and Network Configuration =
+After uploading the code to the ESP32 and resetting the board, it initializes all configurations and features. By connecting the Arduino to a PC and using the serial monitor, users can view debug messages. The serial monitor displays the access point name and IP address. Users can connect to this access point
