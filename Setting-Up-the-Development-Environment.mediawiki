@@ -21,10 +21,10 @@ This section guides you through setting up your development environment for work
 
 === Step 5: Compiling and Uploading Code ===
 # Open your OStad project in VS Code.
-# Make sure the ESP32 board is selected under the Arduino Board Configuration.
-# Compile the code by clicking the checkmark icon in the top-right corner.
-# Connect your ESP32 to your computer via USB.
-# Upload the code to your ESP32 by clicking the right arrow icon next to the checkmark.
+# Make sure the ESP32 board is selected under the Arduino Board Configuration. Press F1 and then search "Arduino: Board Config" and select it.
+# Compile the code by press F1 and then search "Arduino: Verify" and select it.
+# Connect your ESP32 to your computer via USB. Press F1 and then search "Arduino: Select Serial Port" and select it.
+# Upload the code to your ESP32 by press F1 and then search "Arduino: Upload" and select it.
 
 == Conclusion ==
 Following these steps will set up your development environment for working with the OStad ESP32 Arduino library. This setup allows you to develop, compile, and upload your projects efficiently.
