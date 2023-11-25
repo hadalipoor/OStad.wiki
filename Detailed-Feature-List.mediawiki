@@ -1,41 +1,42 @@
-;'''Context Management'''
-Centralizes the handling of system components, streamlining configurations, logging, error handling, validation, clock, file system, network, modules, system monitoring, and security. It acts as a unified control center, simplifying the management of diverse system functionalities.
+=Detailed Feature List=
+==Context Management== 
+: Centralizes the handling of system components, streamlining configurations, logging, error handling, validation, clock, file system, network, modules, system monitoring, and security. It acts as a unified control center, simplifying the management of diverse system functionalities. [https://github.com/hadalipoor/OStad/wiki/Context_Management more details]
 
-= [[Database]] =
-Incorporates Controller and Entity classes for efficient database operations. Inherits from these classes to access simple queries for Insert, Update, Delete, and Get functions. Offers high performance and robust data type features for database management.
+==Database== 
+: Incorporates Controller and Entity classes for efficient database operations. Inherits from these classes to access simple queries for Insert, Update, Delete, and Get functions. Offers high performance and robust data type features for database management. [https://github.com/hadalipoor/OStad/wiki/Database more details]
 
-= [[Log Management]] =
-Features comprehensive logging capabilities for effective system monitoring and debugging. Includes API access and an HTML page for convenient log management within the system.
+==Log Management== 
+: Features comprehensive logging capabilities for effective system monitoring and debugging. Includes API access and an HTML page for convenient log management within the system. [https://github.com/hadalipoor/OStad/wiki/Log-Management more details]
 
-= [[Configuration Management]] =
-Manages various system configurations including authorization and network settings. Allows custom configuration systems through inheritance, supported by OStad's code generator which creates custom configuration managers for user applications.
+==Configuration Management== 
+: Manages various system configurations including authorization and network settings. Allows custom configuration systems through inheritance, supported by OStad's code generator which creates custom configuration managers for user applications. [https://github.com/hadalipoor/OStad/wiki/Configuration-Management more details]
 
-= [[Error Handler]] =
-Implements an efficient error handling mechanism for reliable system operations. Facilitates quick identification and resolution of issues, ensuring system robustness.
+==Error Handler== 
+: Implements an efficient error handling mechanism for reliable system operations. Facilitates quick identification and resolution of issues, ensuring system robustness. [https://github.com/hadalipoor/OStad/wiki/Error-Handler more details]
 
-= [[Clock Management]] =
-Provides multiple clock functionalities for precise timekeeping and synchronization. Supports various clock types to meet diverse time management needs.
+==Clock Management== 
+: Provides multiple clock functionalities for precise timekeeping and synchronization. Supports various clock types to meet diverse time management needs. [https://github.com/hadalipoor/OStad/wiki/Clock-Management more details]
 
-= [[File Manager]] =
-A comprehensive file management system that efficiently handles various file operations. Offers a File Management API for file browsing, opening, deleting, writing, formatting, renaming, moving, copying, and duplicating. Supports SD and SPIFFS storage, with a web interface for file management.
+==File Manager== 
+: A comprehensive file management system that efficiently handles various file operations. Offers a File Management API for file browsing, opening, deleting, writing, formatting, renaming, moving, copying, and duplicating. Supports SD and SPIFFS storage, with a web interface for file management. [https://github.com/hadalipoor/OStad/wiki/File-Manager more details]
 
-= [[Dynamic Module Management]] =
-Facilitates flexible management of system modules, allowing for easy updates and modifications. Includes APIs for module management and an HTML page for user-friendly module handling.
+==Dynamic Module Management== 
+: Facilitates flexible management of system modules, allowing for easy updates and modifications. Includes APIs for module management and an HTML page for user-friendly module handling. [https://github.com/hadalipoor/OStad/wiki/Dynamic-Module-Management more details]
 
-= [[System Monitor]] =
-Enables real-time monitoring of system performance and health. Supports proactive system resource management and troubleshooting, with APIs and an HTML page for system monitoring.
+==System Monitor== 
+: Enables real-time monitoring of system performance and health. Supports proactive system resource management and troubleshooting, with APIs and an HTML page for system monitoring. [https://github.com/hadalipoor/OStad/wiki/System-Monitor more details]
 
-= [[Network Manager]] =
-Robustly manages network functionalities, including Mesh and WiFi networks. Ensures reliable and efficient network operations.
+==Network Manager== 
+: Robustly manages network functionalities, including Mesh and WiFi networks. Ensures reliable and efficient network operations. [https://github.com/hadalipoor/OStad/wiki/Network-Manager more details]
 
-= [[Web Server Handler]] =
-Efficiently manages web server operations, supporting HTTP and HTTPS protocols. Facilitates hosting of web content and ensures smooth server functionality.
+==Web Server Handler== 
+: Efficiently manages web server operations, supporting HTTP and HTTPS protocols. Facilitates hosting of web content and ensures smooth server functionality. [https://github.com/hadalipoor/OStad/wiki/Web-Server-Handler more details]
 
-= [[Authorization]] =
-Implements robust user authentication and authorization mechanisms. Enhances system security by ensuring proper user verification and permissions.
+==Authorization== 
+: Implements robust user authentication and authorization mechanisms. Enhances system security by ensuring proper user verification and permissions. [https://github.com/hadalipoor/OStad/wiki/Authorization more details]
 
-= [[SSL Secure Connection]] =
-Ensures secure data communication over SSL connections. Crucial for maintaining data privacy and integrity in communications.
+==SSL Secure Connection== 
+: Ensures secure data communication over SSL connections. Crucial for maintaining data privacy and integrity in communications. [https://github.com/hadalipoor/OStad/wiki/SSL-Secure-Connection more details]
 
-= [[Custom DateTime Class]] =
-Provides a custom class for handling date and time, including support for Jalali (Persian) DateTime. Caters to specific regional requirements, offering versatility in time management.
+==Custom DateTime Class== 
+: Provides a custom class for handling date and time, including support for Jalali (Persian) DateTime. Caters to specific regional requirements, offering versatility in time management. [https://github.com/hadalipoor/OStad/wiki/Custom-DateTime-Class more details]
