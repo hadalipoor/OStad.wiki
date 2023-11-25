@@ -1,0 +1,83 @@
+== Quick Start Guide ==
+
+This guide provides a step-by-step overview of getting started with the OStad boilerplate. From setting log levels to utilizing the OStad code generator, follow these instructions to begin developing with OStad.
+
+=== Step 1: Setting Log Levels ===
+
+Before including the main OStad header file, you can define the system log level by setting one of the following preprocessor variables:
+
+* <code>#define LOG_LEVEL_DEBUG</code> - For debug level logs.
+* <code>#define LOG_LEVEL_INFO</code> - For informational logs. This is the default level if none is defined.
+* <code>#define LOG_LEVEL_WARNING</code> - For warning level logs.
+* <code>#define LOG_LEVEL_ERROR</code> - For error logs only.
+
+If no log level is defined, the system defaults to <code>LOG_LEVEL_INFO</code>, meaning all logs except debug level will be shown and stored.
+
+Example:
+<code>
+#define LOG_LEVEL_ERROR
+</code>
+This setting will show and store only error logs.
+
+=== Step 2: Initializing OStad ===
+
+To use OStad, first define an object from the OStad library and include necessary headers:
+
+<code>
+#define LOG_LEVEL_DEBUG
+#include <OStad.h>
+#include "cert_key.h" // Include the certificate and private key
+</code>
+
+Initialize the OStad object in the <code>setup()</code> function as follows:
+
+<code>
+void setup() {
+    Serial.begin(115200);
+    LittleFS.begin(true); // Initialize LittleFS before creating OStad object
+
+    // Configure certificate data
+    CertificateData certificateData;
+    certificateData.certificate = const_cast<unsigned char*>(certificate);
+    certificateData.privatekey = const_cast<unsigned char*>(private_key);
+    certificateData.certificate_length = certificate_len;
+    certificateData.privateky_length = private_key_len;
+
+    // Create an OStad instance
+    ostad = new OStad(StorageType::SPIFFS_TYPE, certificateData);
+    // Uncomment below line for HTTP mode
+    // ostad = new OStad(StorageType::SPIFFS_TYPE);
+
+    ostad->begin();
+
+    // Example logs
+    ostad->getContext()->getLogger()->log(LogLevel::INFO_LEVEL, LogTitles::USER_LOGS, "Log message here");
+    
+    // Example API setup
+    ostad->getContext()->getNetwork()->addApi(new ResourceNode("/testapi", REQUEST_METHOD_POST, [](HTTPRequest *req, HTTPResponse *res) {
+        res->send("Hello World");
+    }));
+}
+
+void loop() {
+    ostad->update();
+}
+</code>
+
+=== Step 3: Using the OStad Code Generator ===
+
+The OStad code generator simplifies development by generating code from JSON files. It offers features like database CRUD operations, custom config/API generation, and dynamic module management.
+
+1. Navigate to the library folder in the command line:
+   <code>cd .\code_generator</code>
+
+2. Run the OStad code generator:
+   <code>python OStad.py</code>
+
+3. A window will appear, allowing you to choose a JSON file for code generation. For testing, use the provided "home_security.json" file.
+
+4. After pressing "Generate," a "Open Code" button will appear. Click it to open the generated code folder.
+
+Refer to the [Setting Up the Development Environment](https://github.com/hadalipoor/OStad/wiki/Setting-Up-the-Development-Environment) page on the wiki for details on configuring your development environment.
+
+With these steps, your OStad environment is ready for development. Enjoy coding with OStad!
