@@ -1,0 +1,64 @@
+= Using the Context Class in the OStad Library =
+
+== Introduction ==
+The Context class in the OStad library is a central hub for accessing various functionalities such as logging, network management, and more. This guide will show you how to access the Context class and use its features in your projects.
+
+== Initial Setup ==
+To use the Context class, include the OStad library and any necessary certificates or keys in your project. Begin by defining the log level and including the OStad header:
+
+<source lang="cpp">
+#define LOG_LEVEL_DEBUG
+#include <OStad.h>
+#include "cert_key.h" // Include the certificate and private key
+</source>
+
+== Creating an OStad Instance ==
+Initialize the OStad object in your <code>setup()</code> function. Here's an example of how to do this:
+
+<source lang="cpp">
+void setup() {
+    Serial.begin(115200);
+    LittleFS.begin(true); // Initialize LittleFS before creating the OStad object
+
+    // Configure certificate data
+    CertificateData certificateData;
+    // ...certificate data setup...
+
+    // Create an OStad instance
+    OStad* ostad = new OStad(StorageType::SPIFFS_TYPE, certificateData);
+    ostad->begin();
+}
+</source>
+
+== Accessing the Context ==
+Once you have an OStad instance, you can access the Context class through the <code>getContext()</code> method. The Context class provides access to several functionalities:
+
+=== Logging ===
+Use <code>getLogger()</code> to access logging features.
+<source lang="cpp">
+ostad->getContext()->getLogger()->log(LogLevel::INFO_LEVEL, LogTitles::USER_LOGS, "Log message here");
+</source>
+
+=== Network Management ===
+Access network functionalities through <code>getNetwork()</code>.
+<source lang="cpp">
+ostad->getContext()->getNetwork()->addApi(new ResourceNode("/testapi", REQUEST_METHOD_POST, [](HTTPRequest *req, HTTPResponse *res) {
+    res->send("Hello World");
+}));
+</source>
+
+== Available Features ==
+The Context class allows access to various features of the OStad library. Developers can use the following <code>get</code> methods to access different system components:
+
+* <code>getLogger()</code>: Access the logging interface.
+* <code>getNetwork()</code>: Access the network interface.
+* <code>getClock()</code>: Access the clock interface.
+* <code>getSystemMonitor()</code>: Access the system monitoring interface.
+* <code>getSecurity()</code>: Access the security interface.
+* <code>getModules()</code>: Access additional modules.
+
+== Customization and Extension ==
+For custom features, a separate class named <code>AppContext</code> can be used. It's important to note that the main system context should not be modified with <code>set</code> functions; only <code>get</code> functions should be used for accessing features.
+
+== Conclusion ==
+The Context class in the OStad library simplifies the process of managing and accessing various system components in your application. By following the steps outlined above, developers can efficiently integrate and utilize the rich features offered by the OStad library.
