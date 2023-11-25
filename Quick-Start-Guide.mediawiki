@@ -31,7 +31,7 @@ To use OStad, first define an object from the OStad library and include necessar
 
 Initialize the OStad object in the <code>setup()</code> function as follows:
 
-<code>
+<source lang="cpp">
 void setup() {
     Serial.begin(115200);
     LittleFS.begin(true); // Initialize LittleFS before creating OStad object
@@ -62,7 +62,7 @@ void setup() {
 void loop() {
     ostad->update();
 }
-</code>
+</source>
 
 === Step 3: Using the OStad Code Generator ===
 
