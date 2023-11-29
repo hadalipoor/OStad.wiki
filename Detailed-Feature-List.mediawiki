@@ -1,6 +1,7 @@
 =Detailed Feature List=
 ==Context Management== 
-: Centralizes the handling of system components, streamlining configurations, logging, error handling, validation, clock, file system, network, modules, system monitoring, and security. It acts as a unified control center, simplifying the management of diverse system functionalities. [https://github.com/hadalipoor/OStad/wiki/Context_Management more details]
+: Centralizes the handling of system components, streamlining configurations, logging, error handling, validation, clock, file system, network, modules, system monitoring, and security. It acts as a unified control center, simplifying the management of diverse system functionalities. For a detailed understanding of the underlying `Context` class, see [https://github.com/hadalipoor/OStad/wiki/Context_Class Class details].
+[https://github.com/hadalipoor/OStad/wiki/Context_Management more details]
 
 ==Database== 
 : Incorporates Controller and Entity classes for efficient database operations. Inherits from these classes to access simple queries for Insert, Update, Delete, and Get functions. Offers high performance and robust data type features for database management. [https://github.com/hadalipoor/OStad/wiki/Database more details]
