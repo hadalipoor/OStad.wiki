@@ -2,7 +2,7 @@
 
 == Introduction to Database Management in OStad ==
 * Brief overview of database capabilities in the OStad boilerplate.
-* Explanation of the role of 'Entity.h' and 'MainController.h' classes.[https://github.com/hadalipoor/OStad/wiki/Introduction-to-Database-Management more details]
+* Explanation of the role of [https://github.com/hadalipoor/OStad/wiki/Entity_Class 'Entity.h'] and 'MainController.h' classes.[https://github.com/hadalipoor/OStad/wiki/Introduction-to-Database-Management more details]
 
 == Setting Up Database Classes ==
 * Guide on how to add new classes for each table.
