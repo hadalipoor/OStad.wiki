@@ -1,7 +1,7 @@
 = Using the Context Class in the OStad Library =
 
 == Introduction ==
-The Context class in the OStad library is a central hub for accessing various functionalities such as logging, network management, and more. This guide will show you how to access the Context class and use its features in your projects. [class details https://github.com/hadalipoor/OStad/wiki/Context_Class]
+The Context class in the OStad library is a central hub for accessing various functionalities such as logging, network management, and more. This guide will show you how to access the Context class and use its features in your projects. [https://github.com/hadalipoor/OStad/wiki/Context_Class class details]
 
 == Initial Setup ==
 To use the Context class, include the OStad library and any necessary certificates or keys in your project. Begin by defining the log level and including the OStad header:
