@@ -107,7 +107,7 @@ const String LightScheduleEntity::COLUMN_ACTIONTIME = "ActionTime";
 
 #### Implementing a Table Controller Class
 
-Controllers manage interactions with the database. They extend the [`MainController`](https://github.com/hadalipoor/OStad/wiki/MainController_Class) class. Here's an example of a `LightScheduleController` class:
+Controllers manage interactions with the database. They extend the [`MainController`](https://github.com/hadalipoor/OStad/wiki/MainController-Class) class. Here's an example of a `LightScheduleController` class:
 
 ```cpp
 #ifndef LIGHTSCHEDULECONTROLLER_H
@@ -137,11 +137,11 @@ public:
 
 **Essentials of the Controller Class:**
 
-1. **Class Declaration**: Your controller class should extend [`MainController`](https://github.com/hadalipoor/OStad/wiki/MainController_Class), with your entity class as the template parameter.
+1. **Class Declaration**: Your controller class should extend [`MainController`](https://github.com/hadalipoor/OStad/wiki/MainController-Class), with your entity class as the template parameter.
 
-2. **Constructor**: The constructor initializes the base [`MainController`](https://github.com/hadalipoor/OStad/wiki/MainController_Class) class and sets up any additional context needed for your controller.
+2. **Constructor**: The constructor initializes the base [`MainController`](https://github.com/hadalipoor/OStad/wiki/MainController-Class) class and sets up any additional context needed for your controller.
 
-3. **Custom Functions**: Although basic CRUD operations are provided by [`MainController`](https://github.com/hadalipoor/OStad/wiki/MainController_Class), you can add custom functions to your controller for specific behaviors.
+3. **Custom Functions**: Although basic CRUD operations are provided by [`MainController`](https://github.com/hadalipoor/OStad/wiki/MainController-Class), you can add custom functions to your controller for specific behaviors.
 
 #### Example Usage of Controller and Entity
 
