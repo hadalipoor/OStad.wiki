@@ -27,8 +27,5 @@
 * Common issues users may encounter and their solutions.
 * Frequently asked questions about database management in OStad. [https://github.com/hadalipoor/OStad/wiki/Database-FAQs more details]
 
-== Updating and Maintaining Database Structure ==
-* Guide on how to update and maintain the database structure as the project evolves. [https://github.com/hadalipoor/OStad/wiki/Updating-and-Maintaining-Database-Structure more details]
-
 == Conclusion ==
 * Summarizing the key points of managing databases within the OStad boilerplate.
