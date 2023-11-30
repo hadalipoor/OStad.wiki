@@ -4,7 +4,7 @@ This documentation guides you through the process of creating table controllers 
 
 ## LightScheduleController Overview
 
-`LightScheduleController` is a specific implementation of a table controller in the OStad Boilerplate. It extends the (https://github.com/hadalipoor/OStad/wiki/MainController_Class)[`MainController`] class, providing functionalities tailored to the `LightScheduleEntity`.
+`LightScheduleController` is a specific implementation of a table controller in the OStad Boilerplate. It extends the [`MainController`](https://github.com/hadalipoor/OStad/wiki/MainController_Class) class, providing functionalities tailored to the `LightScheduleEntity`.
 
 ### Constructor
 
