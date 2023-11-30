@@ -30,7 +30,7 @@ These variables correspond to the columns in the database table and are used to 
 
 ### Inheritance and the ID Column
 
-The `LightScheduleEntity` class inherits from the base [`Entity`](https://github.com/hadalipoor/OStad/wiki/Entity_Class) class, which already includes `id` and `timestamp` columns. Therefore, there is no need to reimplement these in the `LightScheduleEntity`.
+The `LightScheduleEntity` class inherits from the base [`Entity`](https://github.com/hadalipoor/OStad/wiki/Entity-Class) class, which already includes `id` and `timestamp` columns. Therefore, there is no need to reimplement these in the `LightScheduleEntity`.
 
 ### Adding Column Data
 
@@ -58,7 +58,7 @@ void setTitle(const String& title) {
 
 Setters use `SetValue` to ensure consistency and reduce coding errors. The column name constants, such as `LightScheduleEntity::COLUMN_TITLE`, are used instead of raw strings.
 
-### Conversion from Base [`Entity`](https://github.com/hadalipoor/OStad/wiki/Entity_Class) Class
+### Conversion from Base [`Entity`](https://github.com/hadalipoor/OStad/wiki/Entity-Class) Class
 
 ```cpp
 static LightScheduleEntity fromEntity(Entity entity)
