@@ -7,8 +7,6 @@ The implementation of database classes in the OStad ESP32 Arduino library involv
 Entities in the OStad ESP32 Arduino library represent database tables. Below is an example of a `LightScheduleEntity` class, which inherits from the [`Entity`](https://github.com/hadalipoor/OStad/wiki/Entity_Class) class. This example demonstrates how to define a simple entity for a table with several conditions.
 
 ```cpp
-#define OSTAD_NETWORK_DISABLE
-#define OSTAD_MODULES_DISABLE
 #ifndef LIGHTSCHEDULEENTITY_H
 #define LIGHTSCHEDULEENTITY_H
 
