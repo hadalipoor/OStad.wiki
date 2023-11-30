@@ -15,10 +15,6 @@
 * Steps to add a new class for table controllers.
 * Details on inheriting from the MainController class. [https://github.com/hadalipoor/OStad/wiki/Creating-Table-Controllers more details]
 
-== Basic CRUD Operations ==
-* Detailed examples of Create, Read, Update, and Delete operations using the OStad database classes.
-* Code snippets and explanations. [https://github.com/hadalipoor/OStad/wiki/Basic-CRUD-Operations more details]
-
 == Advanced Features and Capabilities ==
 * Overview of any advanced features provided by 'Entity.h' and 'MainController.h'.
 * Examples of how to implement and utilize these features. [https://github.com/hadalipoor/OStad/wiki/Database-Advanced-Features-and-Capabilities more details]
