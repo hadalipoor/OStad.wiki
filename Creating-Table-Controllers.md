@@ -1,4 +1,3 @@
-# Creating Table Controllers
 
 This documentation guides you through the process of creating table controllers in the OStad Boilerplate, using `LightScheduleController` as an example. Controllers are crucial for managing the interaction between the database and the application logic.
 
