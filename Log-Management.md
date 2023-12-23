@@ -10,11 +10,11 @@
 
 ## Advanced Logging Techniques
 - Customizing Log Messages
-- Handling Different Log Levels
+- Handling Different Log Levels [See more](https://github.com/hadalipoor/OStad/wiki/Log-Management-Advanced-Logging-Techniques)
 
 ## Integration with System Components
 - Logging with Network Management
-- Logging for Error Handling and Debugging
+- Logging for Error Handling and Debugging [See more](https://github.com/hadalipoor/OStad/wiki/Log-Management-Integration-With-System-Components)
 
 ## Log Storage and Retrieval
 - Storing Logs in File System
@@ -22,12 +22,12 @@
 
 ## Best Practices in Log Management
 - Effective Strategies for Log Management
-- Avoiding Common Logging Pitfalls
+- Avoiding Common Logging Pitfalls [See more](https://github.com/hadalipoor/OStad/wiki/Log-Management-Best-Practices)
 
 ## Troubleshooting and FAQs
 - Common Issues in Log Management
-- Frequently Asked Questions
+- Frequently Asked Questions [See more](https://github.com/hadalipoor/OStad/wiki/Log-Management-Troubleshooting-and-FAQs)
 
 ## Future Enhancements
 - Planned Features for Log Management
-- Contributing to Log Management in OStad
+- Contributing to Log Management in OStad [See more](https://github.com/hadalipoor/OStad/wiki/Log-Management-Future-Enhancements)
