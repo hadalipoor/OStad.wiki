@@ -6,7 +6,7 @@
 
 ## Using `getLogger()` for Effective Logging
 - Accessing the Logging Interface
-- Basic Logging Examples
+- Basic Logging Examples [See more](https://github.com/hadalipoor/OStad/wiki/Log-Management-getLogger())
 
 ## Advanced Logging Techniques
 - Customizing Log Messages
