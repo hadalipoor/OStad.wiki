@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Configuration Management is a cornerstone feature of the OStad ESP32 Arduino Library, enabling efficient and dynamic control over system settings. This feature stands out for its ability to simplify the management of complex configurations, making it an essential tool for both novice and advanced developers. [See more](https://github.com/hadalipoor/OStad/wiki/Configuration-Management)
+Configuration Management is a cornerstone feature of the OStad ESP32 Arduino Library, enabling efficient and dynamic control over system settings. This feature stands out for its ability to simplify the management of complex configurations, making it an essential tool for both novice and advanced developers. [See more](https://github.com/hadalipoor/OStad/wiki/Configuration-Management-Introduction)
 
 ## Real-world Applications and Use Cases
 
