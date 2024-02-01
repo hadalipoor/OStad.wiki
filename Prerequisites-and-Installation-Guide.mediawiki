@@ -19,7 +19,7 @@ The OStad library requires several Arduino libraries. Below is a list of these d
 
 ;HTTPS_Server_Generic:
 * For setting up HTTPS/HTTP Servers on ESP32 and other boards.
-* GitHub: [https://github.com/hadalipoor/HTTPS_Server_Generic khoih-prog/HTTPS_Server_Generic].
+* GitHub: [https://github.com/hadalipoor/HTTPS_Server_Generic].
 
 ;Functional-Vlpp:
 * Aids in functional programming for Arduino SAMD boards.
