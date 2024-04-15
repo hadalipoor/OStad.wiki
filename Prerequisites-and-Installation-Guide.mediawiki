@@ -49,6 +49,10 @@ The OStad library requires several Arduino libraries. Below is a list of these d
 * Supports SSD1306 OLED displays.
 * GitHub: [https://github.com/adafruit/Adafruit_SSD1306 adafruit/Adafruit_SSD1306].
 
+;Wiegand-Protocol-Library-for-Arduino:
+* Supports working with RFID modules.
+* GitHub: [https://github.com/monkeyboard/Wiegand-Protocol-Library-for-Arduino].
+
 Python-based code generator (Ostat.py) in the boilerplate requires Python installation and associated libraries.
 
 = Installation Guide =
